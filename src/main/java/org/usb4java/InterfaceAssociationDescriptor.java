@@ -1,4 +1,5 @@
 /*
+ * Copyright 2013 Klaus Reimer <k@ailis.de>
  * Copyright 2026 SensorsINI
  * See LICENSE.md for licensing information.
  */
